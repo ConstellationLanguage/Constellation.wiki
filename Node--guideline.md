@@ -1,4 +1,4 @@
-##Node Structure
+## Node Structure
 * Node should implement INode, IReceiver interfaces
 * Node input or output should be set in the setup() function.
 
