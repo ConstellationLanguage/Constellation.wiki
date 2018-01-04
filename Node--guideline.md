@@ -7,7 +7,7 @@
 * Incomplete and test nodes should be inside Constellation.ExperimentalNodes. and be setted inside experimental node factory.
 
 ### Pattern.
-Stock nodes should use the node Factory to be instantiated and should be set inside the one linked to it's namespace. Ex: You create a MousePosition.cs class you should add it to Constellation.Unity namespace and instantiate it inside UnityNodeFactory.cs
+Stock nodes should use one of the node Factory to be instantiated and should be set inside the one linked to it's namespace. Ex: You create a MousePosition.cs class you should add it to Constellation.Unity namespace and instantiate it inside UnityNodeFactory.cs
 
 ### Example
 ```
