@@ -8,12 +8,13 @@ Variable has 4 types;
 * Variable[]
 
 ### Setting a variable
-```new Variable();```
+`new Variable();`
+
 Set an empty variable.; 
 
-```new Variable(0);```
-```var variable = new Variable();
-variable.Set(0);```
+`new Variable(0);`
+`var variable = new Variable();
+variable.Set(0);`
 Set a number variable
 
 ```var variable = new Variable("my string");
