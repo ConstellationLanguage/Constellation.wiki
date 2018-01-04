@@ -5,7 +5,9 @@ CREATING A NEW NODE (Use the Var.cs node as a reference, it's one of the most ba
 * Node input or output should be set in the setup() function.
 
 ### Node Namespaces: 
-* should be in inside one of the following namespaces: Constellation.Math, Constellation.UI, Constellation.Unity, Constellation.BasicNodes, Constellation.Physics. Those node should have examples and should be 100% functionnal before they are pushed on /master.
+* 100% functionnal nodes should be in inside one of the following namespaces: Constellation.Math, Constellation.UI, Constellation.Unity, Constellation.BasicNodes, Constellation.Physics.
+* Incomplete and test nodes should be inside Constellation.ExperimentalNodes. and be setted inside experimental node factory.
+
 
 
 
