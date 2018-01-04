@@ -15,10 +15,12 @@ Set an empty variable.;
 `new Variable(0);`
 `var variable = new Variable();
 variable.Set(0);`
+
 Set a number variable
 
-```var variable = new Variable("my string");
-variable.Set(0);```
-on the first line variable is a string and on the second one it become a float
+`var variable = new Variable("my string");
+variable.Set(0);`
+
+On the first line variable is a string and on the second one it become a float
 
 
