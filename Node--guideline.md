@@ -1,10 +1,10 @@
 CREATING A NEW NODE (Use the Var.cs node as a reference, it's one of the most basic ones and easy to understand)
 
-# Structure
+### Structure
 * Node should implement INode, IReceiver interfaces
 * Node input or output should be set in the setup() function.
 
-# Node Namespaces: 
+### Node Namespaces: 
 * should be in inside one of the following namespaces: Constellation.Math, Constellation.UI, Constellation.Unity, Constellation.BasicNodes, Constellation.Physics. Those node should have examples and should be 100% functionnal before they are pushed on /master.
 
 
