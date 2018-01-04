@@ -1,1 +1,1 @@
-[Guideline](https://github.com/AntoineCharton/Constellation/wiki/Node--guideline)
+[Scripting guideline](https://github.com/AntoineCharton/Constellation/wiki/Node--guideline)
