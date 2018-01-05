@@ -5,4 +5,4 @@ Tutorials
 [Beginner tutorial](https://github.com/AntoineCharton/Constellation/wiki/Node--guideline)
 
 Contribute
-[Make a node]
+[Make a node](https://github.com/AntoineCharton/Constellation/wiki/Create-a-node)
