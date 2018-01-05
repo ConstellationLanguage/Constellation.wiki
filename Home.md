@@ -8,4 +8,4 @@ This is where you can find contribution guideline and quick tutorials.
 in progress...
 
 # Contribute
-[Make a node](https://github.com/AntoineCharton/Constellation/wiki/Create-a-node)
+[Create a node](https://github.com/AntoineCharton/Constellation/wiki/Create-a-node)
