@@ -8,6 +8,8 @@ This is where you can find contribution guideline and quick tutorials.
 [Intermediate](https://github.com/AntoineCharton/Constellation/wiki/intermediate)
 
 [Advanced](https://github.com/AntoineCharton/Constellation/wiki/Advanced)
+
+[OSC](https://github.com/AntoineCharton/Constellation/wiki/OSC-(Open-sound-control)-implementation)
 ## Videos
 in progress...
 
