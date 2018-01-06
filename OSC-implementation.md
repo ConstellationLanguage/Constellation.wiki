@@ -1,0 +1,1 @@
+Constellation has an implementation of OSC. An example can be found in OSC_PD folder at Constellation\Assets\Plugins\Constellation\SceneExample\OSC_PD It contain an example linking a cube to a Pure data code.
