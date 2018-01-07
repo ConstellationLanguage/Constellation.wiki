@@ -12,7 +12,7 @@ Watch unity interface [tutorials](https://unity3d.com/learn/tutorials/topics/int
 
 [OSC](https://github.com/AntoineCharton/Constellation/wiki/OSC-(Open-sound-control)-implementation)
 ## Videos
-in progress...
+[Quick start](https://youtu.be/yPl54QOQd78)
 
 # Contribute
 [Create a node](https://github.com/AntoineCharton/Constellation/wiki/Create-a-node)
