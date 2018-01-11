@@ -42,7 +42,6 @@
 - You should see the live values.
 
 ## Integrated documentation
-![alt text]
-(https://static.wixstatic.com/media/cbe6c9_4ae26c3bbdc34eb28a202d41c1a149f2~mv2.png/v1/crop/x_0,y_15,w_901,h_339/fill/w_932,h_354,al_c,lg_1/cbe6c9_4ae26c3bbdc34eb28a202d41c1a149f2~mv2.png)
+![alt text](https://static.wixstatic.com/media/cbe6c9_4ae26c3bbdc34eb28a202d41c1a149f2~mv2.png/v1/crop/x_0,y_15,w_901,h_339/fill/w_932,h_354,al_c,lg_1/cbe6c9_4ae26c3bbdc34eb28a202d41c1a149f2~mv2.png)
 - Click on the question mark on a node to get more informations about it and examples
 
