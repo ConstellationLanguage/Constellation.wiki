@@ -41,4 +41,4 @@ We will start with a counter that count the number of frames.
 ## Conditionals
 add a conditional node.
 The first attribute is the condition. There are four of them: `==`, `<=`, `>=`, `!=`
-The $ sign followed by a number represent the input that is checked. For example `$1` refers to the first input `$3` to the last.
+The $ sign followed by a number represent the input that is checked. For example `$1` refers to the first input. `$3` refers to the last one.
