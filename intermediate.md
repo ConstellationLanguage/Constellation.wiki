@@ -27,6 +27,9 @@
 - Stop playing.
 - Now try to put the word 2 node on top of the word 1.
 - You will see now that word 2 is printing before word 1. 
+`Word 2`
+
+`Word 1`
 
 ## Operations
 We will start with a counter that count the number of frames.
