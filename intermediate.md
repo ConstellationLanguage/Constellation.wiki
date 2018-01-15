@@ -19,7 +19,8 @@
 - Add an other word node, place it bellow the previous word, set the field to "Word 2" and connect it to the print node.
 - Select your cube make sure your constellation editor is opened and hit play!
 - You should see in the console
- `Word 1`
+
+`Word 1`
 
 `Word 2`
 
