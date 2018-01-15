@@ -1,4 +1,10 @@
 # Quick start
+## What will I learn?
+- How to setup constellation.
+- The basics of the interface.
+- How to use live editing
+- How nodes works.
+- How to see nodes help.
 
 ## What do I need?
 - You need the latest version of [unity](https://unity3d.com/get-unity/download)
