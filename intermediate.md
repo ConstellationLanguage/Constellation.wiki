@@ -32,7 +32,7 @@
 
 `Word 1`
 
-## Operations
+## Operations: make a counter
 We will start with a counter that count the number of frames.
 - first add a var node. We will use this to store the current count. It will be used as a storage to keep in memory the current number of frames.
 - Then add an Add node. 
