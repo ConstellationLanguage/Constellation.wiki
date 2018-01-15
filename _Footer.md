@@ -1,0 +1,1 @@
+Not sure you understood everything go check the [video](https://www.youtube.com/watch?v=yPl54QOQd78). It's exactly the same but you can see live what is happening
