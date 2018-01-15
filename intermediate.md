@@ -2,7 +2,7 @@
 - Make a gameobject object react to a user input.
 - Make simple operations like a counter.
 - Conditional nodes.
-- The notion of delta time
+- The notion of delta time.
 
 ## Operations
 We will start with a counter that count the number of frames.
