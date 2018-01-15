@@ -1,7 +1,7 @@
 # !!!!!Work in progress incomplete yet!!!!!
 ## Overview
 - Make a game-object object react to a user input.
-- Make simple operations like a counter.
+- Make operations like a counter.
 - You will be able to understand node execution order. 
 - Conditional nodes.
 - The notion of delta time.
