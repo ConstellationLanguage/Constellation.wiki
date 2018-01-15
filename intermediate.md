@@ -8,14 +8,19 @@
 
 ## Setup
 - Create a new scene, and add a new cube (/Gameobject/3D/Cube).
-- Add a Constellation component to the cube.
+- Add a ConstellationBehaviour component to the cube.
 - Create a new Constellation. Call it intermediateExample. Hit Create.
+- Add your script to the ConstellationBehaviour component.
+- You are setted.
 
-## Execution order.
+## Understand script Execution order.
 - In constellation node are executed from top to bottom.
-- To test that just add a word node and a print node. Enter in the attribute field "Word 01" and connect it to the print.
+- To test that just add a word node and a print node. Enter in the attribute field "Word 1" and connect it to the print.
 - Add an other word node, place it bellow the previous word, set the field to "Word 2" and connect it to the print node.
-- Add a Constellation 
+- Select your cube make sure your constellation editor is opened and hit play!
+- You should see in the console
+ `Word 1`
+`Word 2`
 
 ## Operations
 We will start with a counter that count the number of frames.
