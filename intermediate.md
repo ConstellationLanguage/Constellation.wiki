@@ -20,6 +20,7 @@
 - Select your cube make sure your constellation editor is opened and hit play!
 - You should see in the console
  `Word 1`
+
 `Word 2`
 
 ## Operations
