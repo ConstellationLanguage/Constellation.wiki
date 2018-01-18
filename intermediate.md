@@ -7,7 +7,7 @@
 - The notion of delta time.
 
 ## Setup
-- Create a new scene, and add a new cube (/Gameobject/3D/Cube).
+- Create a new scene, and add a cube gameobject (/Gameobject/3D/Cube).
 - Add a ConstellationBehaviour component to the cube.
 - Create a new Constellation. Call it intermediateExample. Hit Create.
 - Add your script to the ConstellationBehaviour component.
