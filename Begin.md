@@ -63,8 +63,10 @@ If you are not familiar at all with unity I suggest you start with the interface
 - Select the Gameobject on which you assigned your cool script and hit play.
 ![alt text](https://static.wixstatic.com/media/cbe6c9_22ed6088948346fc83a4b6ef837b9fc3~mv2.png/v1/fill/w_600,h_104,al_c,usm_0.66_1.00_0.01/cbe6c9_22ed6088948346fc83a4b6ef837b9fc3~mv2.png)
 - You can see that the first var is set but the second one is not. It's because a cold input is used to set a variable. It does not trigger an output.​
-- To fix that you need to tell the var node push it's value. To do so we will add an Update node and connect it to the warm input of the var
+- To fix that you need to tell the var node push it's value. To do so we will add an Update node and connect it to the warm input of the var.
 ![alt text](https://static.wixstatic.com/media/cbe6c9_dd76f7debe734607b2807df5a50a8cfa~mv2.png/v1/fill/w_701,h_125,al_c,lg_1/cbe6c9_dd76f7debe734607b2807df5a50a8cfa~mv2.png)
+
+### Quick memo.
 - A warm input will trigger an output.
 - A warm output is triggered without warm input. For example keyDown node will trigger an output because a key is pressed.
 - A cold output is triggered only when a warm input receives a message.
