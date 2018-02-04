@@ -66,7 +66,8 @@ If you are not familiar at all with unity I suggest you start with the interface
 - To fix that you need to tell the var node push it's value. To do so we will add an Update node and connect it to the warm input of the var.
 ![alt text](https://static.wixstatic.com/media/cbe6c9_dd76f7debe734607b2807df5a50a8cfa~mv2.png/v1/fill/w_701,h_125,al_c,lg_1/cbe6c9_dd76f7debe734607b2807df5a50a8cfa~mv2.png)
 
-### Quick memo.
+**What should I remember**
+- A cold input set a value but do not push it
 - A warm input will trigger an output.
 - A warm output is triggered without warm input. For example keyDown node will trigger an output because a key is pressed.
 - A cold output is triggered only when a warm input receives a message.
