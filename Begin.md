@@ -43,6 +43,11 @@ If you are not familiar at all with unity I suggest you start with the interface
 
 ## Scripting principles
 
+### Setup
+- Create a new Scene. 
+- Create a new Constellation. From Constellation editor click file/new. The shortcut is ctrl+alt+n. Give your script a cool name!
+- Create a new Gameobject and add a constellationBehaviour component. Add your scipt with a cool name to the constellation behaviour.
+
 ### Anatomy of a node
 ![alt text](https://static.wixstatic.com/media/cbe6c9_908c53aaea714a2e8c80f5515578e157~mv2.png/v1/fill/w_600,h_233,al_c,usm_0.66_1.00_0.01/cbe6c9_908c53aaea714a2e8c80f5515578e157~mv2.png)
 - Inputs set variables in the node.
