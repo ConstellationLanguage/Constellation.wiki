@@ -1,6 +1,6 @@
 # Quick start
 
-If you are not familiar at all with unity I suggest you start with the interface [tutorials](https://unity3d.com/learn/tutorials/topics/interface-essentials) first (Less than an hour). I assume that you are at least familiar with it. 
+If you are not familiar at all with unity I suggest you start with the interface [tutorials](https://unity3d.com/learn/tutorials/topics/interface-essentials) first (Less than an hour). I assume that you are at least some basic knowledge of it. 
 
 ## What will I learn?
 - How to setup constellations.
