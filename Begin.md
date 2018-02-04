@@ -11,11 +11,11 @@ If you are not familiar at all with unity I suggest you start with the interface
 - You need the latest version of [unity](https://unity3d.com/get-unity/download)
 - When your unity is installed, you can Download or clone the repo.
 - Open the project with unity 2017.3.
-- Open the constellation Window (Constellation/editor).
 
 ## The interface
 
 ### Editor overview
+- Open the constellation Window. Can be found in Unity top menus in Window/Constellation Editor.
 ![alt text](https://static.wixstatic.com/media/cbe6c9_88e6cc8d9fde4f9099d8d5f6402861c1~mv2.png/v1/fill/w_767,h_413,al_c,usm_0.66_1.00_0.01/cbe6c9_88e6cc8d9fde4f9099d8d5f6402861c1~mv2.png)
 - Constellation tab:  Currently open constellation
 - Node selection panel: The node list. Click one in the list to add it
