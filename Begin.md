@@ -57,6 +57,7 @@ If you are not familiar at all with unity I suggest you start with the interface
 - Links allow you to connect a node output to a node input.
 
 ### Understanding warm and cold
+**Quick example**
 - For this one I suggest you try to reproduce the examples and experiment with them.
 - Add a word node (Is inside Basics nodes namespace) and 2 var nodes.
 - Connect them to reproduce what's on the image above.
