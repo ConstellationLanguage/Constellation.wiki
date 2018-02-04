@@ -58,9 +58,9 @@ If you are not familiar at all with unity I suggest you start with the interface
 
 ### Understanding warm and cold
 **Quick example**
-- For this one I suggest you try to reproduce the examples and experiment with them.
+- For this one I suggest you try to reproduce the examples and experiment with them. It will be easier for you to understand how it work.
 - Add a word node (Is inside Basics nodes namespace) and 2 var nodes.
-- Connect them to reproduce what's on the image above.
+- Connect them to reproduce what's on the image under.
 - Select the Gameobject on which you assigned your cool script and hit play.
 ![alt text](https://static.wixstatic.com/media/cbe6c9_22ed6088948346fc83a4b6ef837b9fc3~mv2.png/v1/fill/w_600,h_104,al_c,usm_0.66_1.00_0.01/cbe6c9_22ed6088948346fc83a4b6ef837b9fc3~mv2.png)
 - You can see that the first var is set but the second one is not. It's because a cold input is used to set a variable. It does not trigger an output.​
