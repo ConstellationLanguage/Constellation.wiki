@@ -42,7 +42,9 @@ If you are not familiar at all with unity I suggest you start with the interface
 ![alt text](https://static.wixstatic.com/media/cbe6c9_4ae26c3bbdc34eb28a202d41c1a149f2~mv2.png/v1/crop/x_0,y_15,w_901,h_339/fill/w_932,h_354,al_c,lg_1/cbe6c9_4ae26c3bbdc34eb28a202d41c1a149f2~mv2.png)
 - Click on the question mark on a node to get more informations about it and examples.
 
-## Anatomy of a node
+## Scripting principles
+
+### Anatomy of a node
 ![alt text](https://static.wixstatic.com/media/cbe6c9_908c53aaea714a2e8c80f5515578e157~mv2.png/v1/fill/w_600,h_233,al_c,usm_0.66_1.00_0.01/cbe6c9_908c53aaea714a2e8c80f5515578e157~mv2.png)
 - Inputs set variables in the node.
 - Outputs are the result.
@@ -50,7 +52,7 @@ If you are not familiar at all with unity I suggest you start with the interface
 - A Unity variable is an object which inherits from unity object (Example transform, GameObject, Component).
 - Links allow you to connect a node output to a node input.
 
-## Understanding warm and cold
+### Understanding warm and cold
 ![alt text](https://static.wixstatic.com/media/cbe6c9_22ed6088948346fc83a4b6ef837b9fc3~mv2.png/v1/fill/w_600,h_104,al_c,usm_0.66_1.00_0.01/cbe6c9_22ed6088948346fc83a4b6ef837b9fc3~mv2.png)
 - A cold input is used to set a variable. It does not trigger an output.​
 
@@ -60,7 +62,7 @@ If you are not familiar at all with unity I suggest you start with the interface
 - A cold output is triggered only when a warm input receives a message.
 
 
-## Understand script Execution order.
+### Understand script Execution order.
 - In constellation nodes are executed from top to bottom.
 - To test that just add a word node and a print node. Enter in the attribute field "Word 1" and connect it to the print.
 - Add an other word node, place it bellow the previous word, set the field to "Word 2" and connect it to the print node.
