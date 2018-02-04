@@ -13,29 +13,6 @@
 - Add your script to the ConstellationBehaviour component.
 - You are setted.
 
-## Understand script Execution order.
-- In constellation nodes are executed from top to bottom.
-- To test that just add a word node and a print node. Enter in the attribute field "Word 1" and connect it to the print.
-- Add an other word node, place it bellow the previous word, set the field to "Word 2" and connect it to the print node.
-- Select your cube make sure your constellation editor is opened and hit play!
-- You should see in the console
-
-`Word 1`
-
-`Word 2`
-
-![alt text](https://static.wixstatic.com/media/cbe6c9_230efc2218f242bd9221dc0f60469003~mv2.png/v1/fill/w_600,h_518,al_c,usm_0.66_1.00_0.01/cbe6c9_230efc2218f242bd9221dc0f60469003~mv2.png)
-
-- Stop playing.
-- Now try to put the word 2 node on top of the word 1.
-- You will see now that word 2 is printing before word 1. 
-
-`Word 2`
-
-`Word 1`
-
-![alt text](https://static.wixstatic.com/media/cbe6c9_92983f1b2b3542ecb868f3bdbbe5c952~mv2.png/v1/fill/w_600,h_520,al_c,usm_0.66_1.00_0.01/cbe6c9_92983f1b2b3542ecb868f3bdbbe5c952~mv2.png)
-
 ## Operations: make a counter
 We will start with a counter that count the number of frames.
 - first add a var node. We will use this to store the current count. It will be used as a storage to keep in memory the current number of frames.
