@@ -8,6 +8,7 @@ If you are not familiar at all with unity I suggest you start with the interface
 - How to use live editing
 - How nodes works.
 - How to see nodes help.
+- Understanding script execution order
 
 ## What do I need?
 - You need the latest version of [unity](https://unity3d.com/get-unity/download)
