@@ -25,8 +25,10 @@ If you are not familiar at all with unity I suggest you start with the interface
 - Node editor: Where you edit your scripts.
 
 ### Assigning your script to a GameObject
-![alt text](https://static.wixstatic.com/media/cbe6c9_c26b21b554884010ba84d41388d00526~mv2.png/v1/fill/w_267,h_75,al_c/cbe6c9_c26b21b554884010ba84d41388d00526~mv2.png)
+- Create a new scene.
+- Create a new GameObject.
 - Add a Constellation behaviour component to your GameObject
+![alt text](https://static.wixstatic.com/media/cbe6c9_c26b21b554884010ba84d41388d00526~mv2.png/v1/fill/w_267,h_75,al_c/cbe6c9_c26b21b554884010ba84d41388d00526~mv2.png)
 - Add your Constellation script the script field.
 
 ### Live editing
