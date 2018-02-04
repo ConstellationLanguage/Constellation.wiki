@@ -31,7 +31,7 @@ If you are not familiar at all with unity I suggest you start with the interface
 - Add a Constellation behaviour component to your GameObject
 - Add your Constellation script the script field.
 
-### Live editing
+### Live profiling
 - Open the flappy bird example scene.
 - Make sure you have the constellation editor opened (Window/Constellation editor).
 ![alt text](https://static.wixstatic.com/media/cbe6c9_ca78219d477d44998dd55d91d0ae68c2~mv2.png/v1/fill/w_920,h_475,al_c,usm_0.66_1.00_0.01/cbe6c9_ca78219d477d44998dd55d91d0ae68c2~mv2.png)
