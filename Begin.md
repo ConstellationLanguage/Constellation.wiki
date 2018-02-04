@@ -21,21 +21,25 @@ If you are not familiar at all with unity I suggest you start with the interface
 ### The editor
 alt text
 
-Constellation tab: Currently open constellation
-Node selection panel: The node list. Click one in the list to add it
-Node editor: Where you edit your scripts
-Assigning your script to a GameObject
+- Constellation tab: Currently open constellation.
+- Node selection panel: The node list. Click one in the list to add it.
+- Node editor: Where you edit your scripts.
+
+
+### Assigning your script to a GameObject.
+
 alt text
 
-Add a Constellation behaviour component to your GameObject
-Add your Constellation script the script field.
-Live profiling
-Open the flappy bird example scene.
-Make sure you have the constellation editor opened (Window/Constellation editor). alt text
-Hit play.
-Click on the gameobject you want to profile (in this case I suggest selecting Pref_Bird).
-You should see live the bird values.
-Integrated documentation
+- Add a Constellation behaviour component to your GameObject
+- Add your Constellation script the script field.
+- Live profiling
+- Open the flappy bird example scene.
+- Make sure you have the constellation editor opened (Window/Constellation editor). alt text
+- Hit play.
+- Click on the gameobject you want to profile (in this case I suggest selecting Pref_Bird).
+- You should see live the bird values.
+- Integrated documentation
+
 alt text
 
 Click on the question mark on a node to get more informations about it and examples.
