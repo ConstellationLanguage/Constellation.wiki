@@ -58,6 +58,7 @@ If you are not familiar at all with unity I suggest you start with the interface
 
 ### Understanding warm and cold
 - For this one I suggest you try to reproduce the examples and experiment with them.
+- Add a word node (Is inside Basics nodes namespace), a var node and a print node.
 ![alt text](https://static.wixstatic.com/media/cbe6c9_22ed6088948346fc83a4b6ef837b9fc3~mv2.png/v1/fill/w_600,h_104,al_c,usm_0.66_1.00_0.01/cbe6c9_22ed6088948346fc83a4b6ef837b9fc3~mv2.png)
 - A cold input is used to set a variable. It does not trigger an output.​
 
