@@ -39,7 +39,7 @@ alt text
 - Click on the gameobject you want to profile (in this case I suggest selecting Pref_Bird).
 - You should see live the bird values.
 
-###Integrated documentation
+### Integrated documentation
 
 alt text
 
@@ -50,16 +50,16 @@ alt text
 ### Anatomy of a node
 alt text
 
--Inputs set variables in the node.
--Outputs are the result.
--A Variable is either a number, a string, an array, an object, or a list of variable (Very similar to the war in javascript).
+- Inputs set variables in the node.
+- Outputs are the result.
+- A Variable is either a number, a string, an array, an object, or a list of variable (Very similar to the war in javascript).
 - A Unity variable is an object which inherits from unity object (Example transform, GameObject, Component).
 - Links allow you to connect a node output to a node input.
 
 ## Understanding warm and cold
 alt text
 
--A cold input is used to set a variable. It does not trigger an output.​
+- A cold input is used to set a variable. It does not trigger an output.​
 
 alt text
 
