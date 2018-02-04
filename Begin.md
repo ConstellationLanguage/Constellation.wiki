@@ -15,11 +15,12 @@ If you are not familiar at all with unity I suggest you start with the interface
 ## The interface
 
 ### Editor overview
-- Open the constellation Window. Can be found in Unity top menus in Window/Constellation Editor.
+- Open the constellation Window. Can be found in Unity menus in Window/Constellation Editor.
+- Once it's done click Load Constellation button and open bird.asset.
 ![alt text](https://static.wixstatic.com/media/cbe6c9_88e6cc8d9fde4f9099d8d5f6402861c1~mv2.png/v1/fill/w_767,h_413,al_c,usm_0.66_1.00_0.01/cbe6c9_88e6cc8d9fde4f9099d8d5f6402861c1~mv2.png)
-- Constellation tab:  Currently open constellation
-- Node selection panel: The node list. Click one in the list to add it
-- Node editor: Where you edit your scripts
+- Constellation tab:  Currently open constellation.
+- Node selection panel: The node list. Click one in the list to add it.
+- Node editor: Where you edit your scripts.
 
 ### Assigning your script to a GameObject
 ![alt text](https://static.wixstatic.com/media/cbe6c9_c26b21b554884010ba84d41388d00526~mv2.png/v1/fill/w_267,h_75,al_c/cbe6c9_c26b21b554884010ba84d41388d00526~mv2.png)
