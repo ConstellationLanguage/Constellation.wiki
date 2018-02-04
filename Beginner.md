@@ -1,8 +1,10 @@
-# Quick start
+# Beginner
 
 If you are not familiar at all with unity I suggest you start with the interface [tutorials](https://unity3d.com/learn/tutorials/topics/interface-essentials) first (Less than an hour). I assume that you are at least familiar with it. 
 
-## What will I learn?
+## Overview
+
+### What will I learn?
 - How to setup constellation.
 - The basics of the interface.
 - How to use live editing
@@ -10,31 +12,33 @@ If you are not familiar at all with unity I suggest you start with the interface
 - How to see nodes help.
 - Understanding script execution order
 
-## What do I need?
+### What do I need?
 - You need the latest version of [unity](https://unity3d.com/get-unity/download)
 - When your unity is installed, you can Download or clone the repo.
 - Open the project with unity 2017.3.
 - Open the constellation Window (Constellation/editor).
 
-## Editor overview
+## The interface
+
+### The editor
 ![alt text](https://static.wixstatic.com/media/cbe6c9_88e6cc8d9fde4f9099d8d5f6402861c1~mv2.png/v1/fill/w_767,h_413,al_c,usm_0.66_1.00_0.01/cbe6c9_88e6cc8d9fde4f9099d8d5f6402861c1~mv2.png)
 - Constellation tab:  Currently open constellation
 - Node selection panel: The node list. Click one in the list to add it
 - Node editor: Where you edit your scripts
 
-## Assigning your script to a GameObject
+### Assigning your script to a GameObject
 ![alt text](https://static.wixstatic.com/media/cbe6c9_c26b21b554884010ba84d41388d00526~mv2.png/v1/fill/w_267,h_75,al_c/cbe6c9_c26b21b554884010ba84d41388d00526~mv2.png)
 - Add a Constellation behaviour component to your GameObject
 - Add your Constellation script the script field.
 
-## Live editing
+### Live editing
 ![alt text](https://static.wixstatic.com/media/cbe6c9_ca78219d477d44998dd55d91d0ae68c2~mv2.png/v1/fill/w_920,h_475,al_c,usm_0.66_1.00_0.01/cbe6c9_ca78219d477d44998dd55d91d0ae68c2~mv2.png)
 - Hit play.
 - Open a constellation editor window.
 - Click on the gameobject you want to profile.
 - You should see the live values.
 
-## Integrated documentation
+### Integrated documentation
 ![alt text](https://static.wixstatic.com/media/cbe6c9_4ae26c3bbdc34eb28a202d41c1a149f2~mv2.png/v1/crop/x_0,y_15,w_901,h_339/fill/w_932,h_354,al_c,lg_1/cbe6c9_4ae26c3bbdc34eb28a202d41c1a149f2~mv2.png)
 - Click on the question mark on a node to get more informations about it and examples.
 
