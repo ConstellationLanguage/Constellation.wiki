@@ -24,7 +24,7 @@ If you are not familiar at all with unity I suggest you start with the interface
 - Node selection panel: The node list. Click one in the list to add it.
 - Node editor: Where you edit your scripts.
 
-### Live editing
+### Live profiling
 ![alt text](https://static.wixstatic.com/media/cbe6c9_ca78219d477d44998dd55d91d0ae68c2~mv2.png/v1/fill/w_920,h_475,al_c,usm_0.66_1.00_0.01/cbe6c9_ca78219d477d44998dd55d91d0ae68c2~mv2.png)
 - Hit play.
 - Open a constellation editor window.
