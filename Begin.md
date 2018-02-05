@@ -59,7 +59,7 @@ If you are not familiar at all with unity I suggest you start with the interface
 
 ### Understanding warm and cold
 **Quick example**
-- For this one I suggest you try to reproduce the examples and experiment with them. It will be easier for you to understand how it work.
+- For this one I suggest you try to reproduce the examples and experiment with them. It will be easier for you to understand how it works.
 - Add a word node (Is inside Basics nodes namespace) and 2 var nodes.
 - Connect them to reproduce what's on the image under.
 - Select the Gameobject on which you assigned your cool script and hit play.
