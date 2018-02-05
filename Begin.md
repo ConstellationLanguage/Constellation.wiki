@@ -44,6 +44,7 @@ If you are not familiar at all with unity I suggest you start with the interface
 - Click on the question mark on a node to get more information about it and examples
 
 ## Scripting principles
+For this section it's advised to have a unity and constellation window opened. It's will help you understand how it works
 
 ### Setup
 - Create a new Scene. 
