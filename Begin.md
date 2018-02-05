@@ -74,7 +74,7 @@ If you are not familiar at all with unity I suggest you start with the interface
 - A warm output is triggered without warm input. For example keyDown node will trigger an output because a key is pressed.
 - A cold output is triggered only when a warm input receives a message.
 
-### Understand script Execution order.
+### Understand node Execution order.
 - In constellation nodes are executed from top to bottom.
 - To test that just add a word node and a print node. Enter in the attribute field "Word 1" and connect it to the print.
 - Add another word node, place it bellows the previous word, set the field to "Word 2" and connect it to the print node.
