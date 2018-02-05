@@ -28,7 +28,7 @@ If you are not familiar at all with unity I suggest you start with the interface
 ![alt text](https://static.wixstatic.com/media/cbe6c9_ca78219d477d44998dd55d91d0ae68c2~mv2.png/v1/fill/w_920,h_475,al_c,usm_0.66_1.00_0.01/cbe6c9_ca78219d477d44998dd55d91d0ae68c2~mv2.png)
 - Open the FlappyBird scene.
 - Hit play.
-- Click on gameobject that has a constellation script attached. In this example it's  pref_bird
+- Click on gameobject that has a constellation script attached. In this example, it's  pref_bird
 - You should see the live values.
 
 ### Assigning your script to a GameObject
@@ -40,14 +40,14 @@ If you are not familiar at all with unity I suggest you start with the interface
 
 ### Integrated documentation
 ![alt text](https://static.wixstatic.com/media/cbe6c9_4ae26c3bbdc34eb28a202d41c1a149f2~mv2.png/v1/crop/x_0,y_15,w_901,h_339/fill/w_932,h_354,al_c,lg_1/cbe6c9_4ae26c3bbdc34eb28a202d41c1a149f2~mv2.png)
-- Click on the question mark on a node to get more informations about it and examples
+- Click on the question mark on a node to get more information about it and examples
 
 ## Scripting principles
 
 ### Setup
 - Create a new Scene. 
-- Create a new Constellation. From Constellation editor click file/new. The shortcut is ctrl+alt+n. Give your script a cool name!
-- Create a new Gameobject and add a constellationBehaviour component. Add your scipt with a cool name to the constellation behaviour.
+- Create a new Constellation. From Constellation editor, click file/new. The shortcut is ctrl+alt+n. Give your script a cool name!
+- Create a new Gameobject and add a constellationBehaviour component. Add your script with a cool name to the constellation behaviour.
 
 ### Anatomy of a node
 ![alt text](https://static.wixstatic.com/media/cbe6c9_908c53aaea714a2e8c80f5515578e157~mv2.png/v1/fill/w_600,h_233,al_c,usm_0.66_1.00_0.01/cbe6c9_908c53aaea714a2e8c80f5515578e157~mv2.png)
@@ -64,12 +64,12 @@ If you are not familiar at all with unity I suggest you start with the interface
 - Connect them to reproduce what's on the image under.
 - Select the Gameobject on which you assigned your cool script and hit play.
 ![alt text](https://static.wixstatic.com/media/cbe6c9_22ed6088948346fc83a4b6ef837b9fc3~mv2.png/v1/fill/w_600,h_104,al_c,usm_0.66_1.00_0.01/cbe6c9_22ed6088948346fc83a4b6ef837b9fc3~mv2.png)
-- You can see that the first var is set but the second one is not. It's because a cold input is used to set a variable. It does not trigger an output.​
-- To fix that you need to tell the var node push it's value. To do so we will add an Update node and connect it to the warm input of the var.
+- You can see that the first var is set, but the second one is not. It's because a cold input is used to set a variable. It does not trigger an output.​
+- To fix that you need to tell the var node push its value. To do so, we will add an Update node and connect it to the warm input of the var.
 ![alt text](https://static.wixstatic.com/media/cbe6c9_dd76f7debe734607b2807df5a50a8cfa~mv2.png/v1/fill/w_701,h_125,al_c,lg_1/cbe6c9_dd76f7debe734607b2807df5a50a8cfa~mv2.png)
 
 **What should I remember**
-- A cold input set a value but do not push it
+- A cold input sets a value but do not push it
 - A warm input will trigger an output.
 - A warm output is triggered without warm input. For example keyDown node will trigger an output because a key is pressed.
 - A cold output is triggered only when a warm input receives a message.
@@ -77,7 +77,7 @@ If you are not familiar at all with unity I suggest you start with the interface
 ### Understand script Execution order.
 - In constellation nodes are executed from top to bottom.
 - To test that just add a word node and a print node. Enter in the attribute field "Word 1" and connect it to the print.
-- Add an other word node, place it bellow the previous word, set the field to "Word 2" and connect it to the print node.
+- Add another word node, place it bellows the previous word, set the field to "Word 2" and connect it to the print node.
 - Select your cube make sure your constellation editor is opened and hit play!
 - You should see in the console
 
