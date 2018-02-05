@@ -98,9 +98,9 @@ If you are not familiar at all with unity I suggest you start with the interface
 
 ![alt text](https://static.wixstatic.com/media/cbe6c9_92983f1b2b3542ecb868f3bdbbe5c952~mv2.png/v1/fill/w_600,h_520,al_c,usm_0.66_1.00_0.01/cbe6c9_92983f1b2b3542ecb868f3bdbbe5c952~mv2.png)
 
-## Move a gameobject on key pressed.
+## Move a gameobject
 
-### Setting a gameobject position
+### Transform
 - Create a new Constellation.
 - Add it to a cube.
 - Add a transform node.
