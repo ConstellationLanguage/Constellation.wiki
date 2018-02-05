@@ -124,11 +124,15 @@ If you are not familiar at all with unity I suggest you start with the interface
 - You can try messing around with the values to understand a bit how it works.
 
 ## Little exercise.
+ **Interface** 
 - Reproduce the script on the image under and understand what it does using internal documentation. 
-- Move the Y position instead of the Z position.
 - Assign it to a Gameobject.
+
+**Scripting** 
+- Move the Y position instead of the Z position.
+
  
 ![alt text](https://static.wixstatic.com/media/cbe6c9_33223366ec0f41a7ab5667fa173633f8~mv2.png/v1/fill/w_600,h_226,al_c,usm_0.66_1.00_0.01/cbe6c9_33223366ec0f41a7ab5667fa173633f8~mv2.png)
 
-**Bonus**
+**Bonus: Warm and cold**
 - Try to print in the console the rotation on the X axis of the transform (int you will require a split Vec3 node).
