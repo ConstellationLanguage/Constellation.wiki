@@ -99,5 +99,9 @@ If you are not familiar at all with unity I suggest you start with the interface
 ![alt text](https://static.wixstatic.com/media/cbe6c9_92983f1b2b3542ecb868f3bdbbe5c952~mv2.png/v1/fill/w_600,h_520,al_c,usm_0.66_1.00_0.01/cbe6c9_92983f1b2b3542ecb868f3bdbbe5c952~mv2.png)
 
 ## Move a gameobject on key pressed.
-![alt text](https://static.wixstatic.com/media/cbe6c9_33223366ec0f41a7ab5667fa173633f8~mv2.png/v1/fill/w_600,h_226,al_c,usm_0.66_1.00_0.01/cbe6c9_33223366ec0f41a7ab5667fa173633f8~mv2.png)
+![alt text]
+(https://static.wixstatic.com/media/cbe6c9_2e5bbd776372461d9831076e61b16285~mv2.png/v1/fill/w_600,h_229,al_c,usm_0.66_1.00_0.01/cbe6c9_2e5bbd776372461d9831076e61b16285~mv2.png)
+![alt text]
+
+(https://static.wixstatic.com/media/cbe6c9_33223366ec0f41a7ab5667fa173633f8~mv2.png/v1/fill/w_600,h_226,al_c,usm_0.66_1.00_0.01/cbe6c9_33223366ec0f41a7ab5667fa173633f8~mv2.png)
 
