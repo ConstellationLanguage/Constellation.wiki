@@ -26,8 +26,9 @@ If you are not familiar at all with unity I suggest you start with the interface
 
 ### Live profiling
 ![alt text](https://static.wixstatic.com/media/cbe6c9_ca78219d477d44998dd55d91d0ae68c2~mv2.png/v1/fill/w_920,h_475,al_c,usm_0.66_1.00_0.01/cbe6c9_ca78219d477d44998dd55d91d0ae68c2~mv2.png)
+- Open the FlappyBird scene.
 - Hit play.
-- Click on the gameobject you want to profile.
+- Click on gameobject that has a constellation script attached.
 - You should see the live values.
 
 ### Assigning your script to a GameObject
