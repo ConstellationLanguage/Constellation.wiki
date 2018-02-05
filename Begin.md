@@ -6,6 +6,7 @@ If you are not familiar at all with unity I suggest you start with the interface
 - How to setup constellations.
 - The basic of the interface.
 - The basic principles of Constellation scripting.
+- Controlling a gameobject.
 
 ## What do I need?
 - You need the latest version of [unity](https://unity3d.com/get-unity/download)
