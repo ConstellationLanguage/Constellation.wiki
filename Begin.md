@@ -4,8 +4,8 @@ If you are not familiar at all with unity I suggest you start with the interface
 
 ## What will I learn?
 - How to setup constellations.
-- The basics of the interface.
-- The basics principles of Constellation scripting.
+- The basic of the interface.
+- The basic principles of Constellation scripting.
 
 ## What do I need?
 - You need the latest version of [unity](https://unity3d.com/get-unity/download)
