@@ -101,9 +101,11 @@ If you are not familiar at all with unity I suggest you start with the interface
 ## Move a gameobject on key pressed.
 
 ### Setting a gameobject position
+- Create a new Constellation.
+- Add it to a cube.
 - Add a transform node.
 
-**A transform node has 5 inputs**
+**see that A transform node has 5 inputs**
 1. The transform (default is the gameobject to which it's attached)
 2. Position (Vec3).
 3. Rotation (Vec3).
@@ -116,10 +118,8 @@ If you are not familiar at all with unity I suggest you start with the interface
 3. The scale.
 4. The transform.
 
-If you want to see more details on the inputs or outputs you can right click over one. It will show you basics informations.
-
-- To set the position you will need a Vec3 node. Add one and connect it to the second intput of the node
-
+- If you want to see more details on the inputs or outputs you can right click over one. It will show you basics informations.
+- To set the position you will need a Vec3 node. Add one and connect it to the second intput of the node (see image).
 ![alt text](https://static.wixstatic.com/media/cbe6c9_2e5bbd776372461d9831076e61b16285~mv2.png/v1/fill/w_600,h_229,al_c,usm_0.66_1.00_0.01/cbe6c9_2e5bbd776372461d9831076e61b16285~mv2.png)
 
 ![alt text](https://static.wixstatic.com/media/cbe6c9_33223366ec0f41a7ab5667fa173633f8~mv2.png/v1/fill/w_600,h_226,al_c,usm_0.66_1.00_0.01/cbe6c9_33223366ec0f41a7ab5667fa173633f8~mv2.png)
