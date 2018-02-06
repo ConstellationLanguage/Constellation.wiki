@@ -11,7 +11,11 @@
 - You are setted!
 
 ## Make a frame counter
+### Code.
+Reproduce the image above.
 ![alt text](https://static.wixstatic.com/media/cbe6c9_b28307cdf7ab405d8abeae0462d28355~mv2.png/v1/fill/w_600,h_282,al_c,usm_0.66_1.00_0.01/cbe6c9_b28307cdf7ab405d8abeae0462d28355~mv2.png)
+
+### What's happening?
 1. Store the value to add and push it on Update.
 2. Store the current count.
 3. Add the current count to the incremental value.
