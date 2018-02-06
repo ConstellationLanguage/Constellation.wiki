@@ -21,7 +21,7 @@
 
 ### When could I use it?
 1. To store a character life.
-![alt text](https://static.wixstatic.com/media/cbe6c9_fc6bbd6675c5469990c53af0203e3a60~mv2.png/v1/fill/w_550,h_312,al_c,usm_0.66_1.00_0.01/cbe6c9_fc6bbd6675c5469990c53af0203e3a60~mv2.png)
+![alt text](https://static.wixstatic.com/media/cbe6c9_fc6bbd6675c5469990c53af0203e3a60~mv2.png/v1/fill/w_602,h_312,al_c,usm_0.66_1.00_0.01/cbe6c9_fc6bbd6675c5469990c53af0203e3a60~mv2.png)
 
 
 ## Conditionals
