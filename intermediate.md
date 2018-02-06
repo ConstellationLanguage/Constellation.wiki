@@ -19,7 +19,6 @@
 2. Store the current count.
 3. Add the current count to the incremental value.
 
-
 ## Conditionals
 - add a conditional node.
 - The first attribute is the condition. There are four of them: `==`, `<=`, `>=`, `!=`
