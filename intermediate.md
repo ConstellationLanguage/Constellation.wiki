@@ -1,24 +1,18 @@
-# !!!!!Work in progress incomplete yet!!!!!
-## Overview
-- Make a game-object object react to a user input.
-- Make operations like a counter.
-- You will be able to understand node execution order. 
+# What will I learn?
+- Basic operations.
+- A character reacting to an user input
 - Conditional nodes.
-- The notion of delta time.
 
-## Setup
+# Setup
 - Create a new scene, and add a cube gameobject (/Gameobject/3D/Cube).
 - Add a ConstellationBehaviour component to the cube.
-- Create a new Constellation. Call it intermediateExample. Hit Create.
+- Create a new Constellation. Give it a cool name.
 - Add your script to the ConstellationBehaviour component.
-- You are setted.
+- You are setted!
 
-## Operations: make a counter
-We will start with a counter that count the number of frames.
-- first add a var node. We will use this to store the current count. It will be used as a storage to keep in memory the current number of frames.
-- Then add an Add node. 
-- Plug the Add node output into the cold input of the var node. And the output of the var into the cold input of the Add.
-- 
+## Make a frame counter
+[!alt](https://static.wixstatic.com/media/cbe6c9_45556ed6c3e24f3692f01404bf83e948~mv2.png/v1/fill/w_600,h_282,al_c,usm_0.66_1.00_0.01/cbe6c9_45556ed6c3e24f3692f01404bf83e948~mv2.png)
+
 
 ## Conditionals
 - add a conditional node.
