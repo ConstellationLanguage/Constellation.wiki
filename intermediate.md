@@ -26,7 +26,7 @@
 
 ## Conditionals
 - add a conditional node.
-- The first attribute is the condition. There are four of them: `==`, `<=`, `>=`, `!=`
+- The first attribute is the condition. There are 6 of them: `==`, `<=`, `>=`, `!=`, `<`, `>`
 - The $ sign followed by a number represent the input that is checked. For example `$1` refers to the first input. `$3` refers to the last one.
 - The then field can output a constant number or word. For example if you enter 1 in this field the node will output one when the condition is met. If you put $1 on this field it will output the first input of the if node.
 - The else field work the same as the then field but output a value if the condition aren't met.
