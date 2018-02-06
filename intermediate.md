@@ -1,5 +1,5 @@
 # What will I learn?
-- Basic operations.
+- Basic operations and patterns.
 - A character reacting to an user input
 - Conditional nodes.
 
