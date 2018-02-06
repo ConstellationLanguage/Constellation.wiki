@@ -11,7 +11,7 @@
 - You are setted!
 
 ## Make a frame counter
-[!alt text](https://static.wixstatic.com/media/cbe6c9_45556ed6c3e24f3692f01404bf83e948~mv2.png/v1/fill/w_600,h_282,al_c,usm_0.66_1.00_0.01/cbe6c9_45556ed6c3e24f3692f01404bf83e948~mv2.png)
+![alt text](https://static.wixstatic.com/media/cbe6c9_45556ed6c3e24f3692f01404bf83e948~mv2.png/v1/fill/w_600,h_282,al_c,usm_0.66_1.00_0.01/cbe6c9_45556ed6c3e24f3692f01404bf83e948~mv2.png)
 
 
 ## Conditionals
