@@ -25,6 +25,7 @@
 
 
 ## Conditionals
+![alt text](https://static.wixstatic.com/media/cbe6c9_d8d692ce97b646f0b33094518e6f0caf~mv2.png/v1/fill/w_600,h_246,al_c,usm_0.66_1.00_0.01/cbe6c9_d8d692ce97b646f0b33094518e6f0caf~mv2.png)
 - add a conditional node.
 - The first attribute is the condition. There are 6 of them: `==`, `<=`, `>=`, `!=`, `<`, `>`
 - The $ sign followed by a number represent the input that is checked. For example `$1` refers to the first input. `$3` refers to the last one.
