@@ -126,7 +126,7 @@ For this section it's advised to have a unity and constellation window opened. I
 
 ## Little exercise.
  **Interface** 
-- Reproduce the script on the image under and understand what it does using internal documentation. 
+- Reproduce the script on the image below and understand what it does using internal documentation. 
 - Assign it to a Gameobject.
 
 **Scripting** 
