@@ -26,10 +26,21 @@
 
 ## Condition
 ![alt text](https://static.wixstatic.com/media/cbe6c9_d8d692ce97b646f0b33094518e6f0caf~mv2.png/v1/fill/w_600,h_246,al_c,usm_0.66_1.00_0.01/cbe6c9_d8d692ce97b646f0b33094518e6f0caf~mv2.png)
-- add a conditional node.
+- Condition node works like a if in programming.
+
+### attributes
 - The first attribute is the condition. There are 6 of them: `==`, `<=`, `>=`, `!=`, `<`, `>`
 - The $ sign followed by a number represent the input that is checked. For example `$1` refers to the first input. `$3` refers to the last one.
 - The then field can output a constant number or word. For example if you enter 1 in this field the node will output one when the condition is met. If you put $1 on this field it will output the first input of the if node.
 - The else field work the same as the then field but output a value if the condition aren't met.
-- I suggest you try click the question mark and see the examples attached. It some real time uses
+
+### inputs
+1. $1.
+2. $2.
+3. $3.
+
+### outputs.
+1. Output a variable when condition is met.
+2. Output variable when condition is not met.
+3. Always output a variable.
 
