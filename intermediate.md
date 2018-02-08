@@ -1,5 +1,5 @@
 # What will I learn?
-- Basic operations and patterns (condition, counter, ).
+- Basic operations and patterns (condition, make a counter...).
 - A character reacting to an user input
 
 # Setup
