@@ -23,7 +23,6 @@
 1. To store a character life.
 ![alt text](https://static.wixstatic.com/media/cbe6c9_fc6bbd6675c5469990c53af0203e3a60~mv2.png/v1/fill/w_602,h_312,al_c,usm_0.66_1.00_0.01/cbe6c9_fc6bbd6675c5469990c53af0203e3a60~mv2.png)
 
-
 ## Condition
 ![alt text](https://static.wixstatic.com/media/cbe6c9_d8d692ce97b646f0b33094518e6f0caf~mv2.png/v1/fill/w_600,h_246,al_c,usm_0.66_1.00_0.01/cbe6c9_d8d692ce97b646f0b33094518e6f0caf~mv2.png)
 - Condition node works like a if in programming.
