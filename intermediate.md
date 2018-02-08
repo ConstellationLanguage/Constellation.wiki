@@ -54,6 +54,7 @@
 ![alt text](https://static.wixstatic.com/media/cbe6c9_0ed6498714924de0af573319e841fdca~mv2.png/v1/fill/w_1034,h_250,al_c/cbe6c9_0ed6498714924de0af573319e841fdca~mv2.png)
 
 # Practice
-- Make a script so the camera look at your moving character
-Hint you will need an object attribute node
+- Make a script so the camera look at your moving character.
+
+Hint you will need an object attribute node to track your character.
 
