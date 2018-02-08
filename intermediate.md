@@ -1,7 +1,6 @@
 # What will I learn?
-- Basic operations and patterns.
+- Basic operations and patterns (condition, counter, ).
 - A character reacting to an user input
-- Conditional nodes.
 
 # Setup
 - Create a new scene, and add a cube gameobject (/Gameobject/3D/Cube).
