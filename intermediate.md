@@ -46,3 +46,5 @@
 2. Output variable when condition is not met.
 3. Always output a variable.
 
+# Making a simple character 
+
