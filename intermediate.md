@@ -47,5 +47,9 @@
 3. Always output a variable.
 
 # Character movement.
+## Move your character with W,A,S,D
 ![alt text](https://static.wixstatic.com/media/cbe6c9_007a91598f1e4ac5abd13ca08bc70887~mv2.png/v1/fill/w_600,h_252,al_c,usm_0.66_1.00_0.01/cbe6c9_007a91598f1e4ac5abd13ca08bc70887~mv2.png)
+
+## Make it look to your mouse position
+![alt text](https://static.wixstatic.com/media/cbe6c9_0ed6498714924de0af573319e841fdca~mv2.png/v1/fill/w_1034,h_250,al_c/cbe6c9_0ed6498714924de0af573319e841fdca~mv2.png)
 
