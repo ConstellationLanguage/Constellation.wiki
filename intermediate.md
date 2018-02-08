@@ -46,5 +46,6 @@
 2. Output variable when condition is not met.
 3. Always output a variable.
 
-# Making a simple character 
+# Character movement.
+![alt text](https://static.wixstatic.com/media/cbe6c9_007a91598f1e4ac5abd13ca08bc70887~mv2.png/v1/fill/w_600,h_252,al_c,usm_0.66_1.00_0.01/cbe6c9_007a91598f1e4ac5abd13ca08bc70887~mv2.png)
 
