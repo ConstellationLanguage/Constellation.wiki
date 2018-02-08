@@ -23,8 +23,7 @@
 1. To store a character life.
 ![alt text](https://static.wixstatic.com/media/cbe6c9_fc6bbd6675c5469990c53af0203e3a60~mv2.png/v1/fill/w_602,h_312,al_c,usm_0.66_1.00_0.01/cbe6c9_fc6bbd6675c5469990c53af0203e3a60~mv2.png)
 2. Moving a character
-![alt text]
-(https://static.wixstatic.com/media/cbe6c9_f7b1ebf4b3a946559aaefc6f418dbe80~mv2.png/v1/fill/w_600,h_216,al_c,usm_0.66_1.00_0.01/cbe6c9_f7b1ebf4b3a946559aaefc6f418dbe80~mv2.png)
+![alt text](https://static.wixstatic.com/media/cbe6c9_f7b1ebf4b3a946559aaefc6f418dbe80~mv2.png/v1/fill/w_600,h_216,al_c,usm_0.66_1.00_0.01/cbe6c9_f7b1ebf4b3a946559aaefc6f418dbe80~mv2.png)
 
 ## Condition
 ![alt text](https://static.wixstatic.com/media/cbe6c9_d8d692ce97b646f0b33094518e6f0caf~mv2.png/v1/fill/w_600,h_246,al_c,usm_0.66_1.00_0.01/cbe6c9_d8d692ce97b646f0b33094518e6f0caf~mv2.png)
