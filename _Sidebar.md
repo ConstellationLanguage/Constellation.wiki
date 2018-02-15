@@ -5,7 +5,7 @@
 
 [advanced](https://github.com/AntoineCharton/ConstellationLanguage/wiki/Advanced)
 
-[OSC](https://github.com/AntoineCharton/ConstellationLanguage/wiki/OSC-(Open-sound-control)-implementation)
+[OSC](https://github.com/ConstellationLanguage/Constellation/wiki/OSC-(Open-sound-control)-implementation)
 
 ### Contribute
 [Create a node](https://github.com/ConstellationLanguage/Constellation/wiki/Create-a-node)
