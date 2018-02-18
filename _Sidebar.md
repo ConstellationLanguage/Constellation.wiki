@@ -3,7 +3,7 @@
 
 [intermediate](https://github.com/ConstellationLanguage/Constellation/wiki/intermediate)
 
-[advanced](https://github.com/AntoineCharton/ConstellationLanguage/wiki/Advanced)
+[advanced](https://github.com/ConstellationLanguage/Constellation/wiki/Advanced)
 
 [OSC](https://github.com/ConstellationLanguage/Constellation/wiki/OSC-(Open-sound-control)-implementation)
 
