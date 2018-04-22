@@ -55,7 +55,7 @@ Keep in mind there is a lot of different ways to achieve this. You could also us
 
 ## Make it look at your mouse position
 ![alt text](https://static.wixstatic.com/media/cbe6c9_0ed6498714924de0af573319e841fdca~mv2.png/v1/fill/w_1034,h_250,al_c/cbe6c9_0ed6498714924de0af573319e841fdca~mv2.png)
-
+1. 
 # Practice
 - Make a script so the camera look at your moving character.
 
