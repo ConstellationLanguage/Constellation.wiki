@@ -55,8 +55,10 @@ Keep in mind there is a lot of different ways to achieve this. You could also us
 
 ## Make it look at your mouse position
 ![alt text](https://static.wixstatic.com/media/cbe6c9_0ed6498714924de0af573319e841fdca~mv2.png/v1/fill/w_1034,h_250,al_c/cbe6c9_0ed6498714924de0af573319e841fdca~mv2.png)
-1. The LookAtPosition node needs the position of the GameObject and the position of where it should look at. When the warm input is triggered it outputs a target rotation.
-2. The camera ray node needs a 2d position relative to your screen. It outputs an an array of 3 floats (x,y,z).
+1. The camera ray node needs a 2d position relative to your screen. It outputs an an array of 3 floats (x,y,z).
+2. The LookAtPosition node needs the position of the GameObject and the position of where it should look at. When the warm input is triggered it outputs a target rotation.
+3. At the end you split the target rotation to get only the Y axis of the target rotation.
+An extra step could be to smooth over time this value so your character does not rotate in one frame.
 
 # Practice
 - Make a script so the camera look at your moving character.
