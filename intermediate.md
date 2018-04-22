@@ -23,7 +23,7 @@
 ### When could I use it?
 1. To store a character life. In this example the S key simulate an event that make the character loose some life.
 ![alt text](https://static.wixstatic.com/media/cbe6c9_fc6bbd6675c5469990c53af0203e3a60~mv2.png/v1/fill/w_602,h_312,al_c,usm_0.66_1.00_0.01/cbe6c9_fc6bbd6675c5469990c53af0203e3a60~mv2.png)
-2. Moving a character
+2. Moving a character. 
 ![alt text](https://static.wixstatic.com/media/cbe6c9_f7b1ebf4b3a946559aaefc6f418dbe80~mv2.png/v1/fill/w_600,h_216,al_c,usm_0.66_1.00_0.01/cbe6c9_f7b1ebf4b3a946559aaefc6f418dbe80~mv2.png)
 
 ## Condition
