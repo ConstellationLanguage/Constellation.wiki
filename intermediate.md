@@ -50,7 +50,7 @@
 ## Move your character with W,A,S,D
 ![alt text](https://static.wixstatic.com/media/cbe6c9_007a91598f1e4ac5abd13ca08bc70887~mv2.png/v1/fill/w_600,h_252,al_c,usm_0.66_1.00_0.01/cbe6c9_007a91598f1e4ac5abd13ca08bc70887~mv2.png)
 1. Character controller node will add the Unity CharacterController component on the gameobject on which the constellation is attached to.
-2. You need to use Delta times if your framerate is not another.
+2. You need to use Delta times if your framerate is not constant.
 Keep in mind there is a lot of different ways to achieve this. You could also use a transform or rigid body node depending on what kind of movement you need.
 
 ## Make it look at your mouse position
