@@ -10,3 +10,6 @@
 ### Contribute
 [Create a node](https://github.com/ConstellationLanguage/Constellation/wiki/Create-a-node)
 
+### Documentation
+[Error codes] link
+
